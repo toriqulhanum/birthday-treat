@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dortin's Special Day</title>
+    <link rel="icon" href="foto/icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="stars-container"></div>
+    <div id="blurry-hearts-container">
+        <div class="blurry-heart" style="top: 5%; left: 10%;">🤍</div>
+        <div class="blurry-heart" style="top: 50%; left: 80%;">🤍</div>
+        <div class="blurry-heart" style="top: 75%; left: 15%;">🤍</div>
+        <div class="blurry-heart" style="top: 20%; left: 65%;">🤍</div>
+        <div class="blurry-heart" style="top: 80%; left: 75%;">🤍</div>
+    </div>
+
+    <div id="music-status" class="music-indicator hidden">
+        <div class="music-info">
+            <span class="song-title">Playing  favorite song...</span>
+            <span class="user-handle">@Raim Laode</span>
+        </div>
+        <div class="music-icon">🎵</div>
+    </div>
+
+    <section id="hero">
+        <h1 class="subtitle">✨ MENGHITUNG HARI ✨</h1>
+        <h1>Her Special Day<br><i>is Coming</i></h1>
+        <p class="desc">Sesuatu yang indah sedang menunggu untukmu 🤍</p>
+        
+        <div class="countdown">
+            <div class="time-box"><span id="days">00</span><small>HARI</small></div>
+            <div class="time-box"><span id="hours">00</span><small>JAM</small></div>
+            <div class="time-box"><span id="minutes">00</span><small>MENIT</small></div>
+            <div class="time-box"><span id="seconds">00</span><small>DETIK</small></div>
+        </div>
+
+        <p id="waiting-text" class="desc" style="font-size: 0.85rem; margin-bottom: 15px;">⏳ Beberapa detik lagi...</p>
+        <button id="open-gift-btn" disabled style="cursor: not-allowed; opacity: 0.6;">🔒 TUNGGU SAMPAI WAKTUNYA 🔒</button>
+    </section>
+
+    <section id="section-gift" class="content-section hidden">
+        <h1 class="section-title">Ada Sesuatu Untukmu</h1>
+        <div class="gift-container" id="tap-gift">
+            <img src="foto/kado.png" alt="Kotak Kado Spesial" class="custom-gift-image">
+            <p class="desc" style="margin-top: 20px;">Klik kado untuk membuka 🤍</p>
+        </div>
+    </section>
+
+    <section id="section-cover" class="content-section hidden">
+        <div class="cover-layout">
+            <div class="side-polaroids left-polaroids">
+                <div class="polaroid-mini"><img src="foto/1.PNG" alt="Memori"></div>
+                <div class="polaroid-mini"><img src="foto/2.jpg" alt="Memori"></div>
+                <div class="polaroid-mini"><img src="foto/15.jpg" alt="Memori"></div>
+            </div>
+            <div class="center-title">
+                <h1 class="section-title">A Love Letter For You</h1>
+                <h1 style="font-size: 4.5rem; line-height: 1.1; margin: 15px 0;">Your<br>Special Day</h1>
+                <p class="desc">Created with love, just for you</p>
+                <button class="next-btn" data-next="section-letter">Read My Letter ➔</button>
+            </div>
+            <div class="side-polaroids right-polaroids">
+                <div class="polaroid-mini"><img src="foto/7.jpg" alt="Memori"></div>
+                <div class="polaroid-mini"><img src="foto/12.jpg" alt="Memori"></div>
+                <div class="polaroid-mini"><img src="foto/14.jpg" alt="Memori"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="section-letter" class="content-section hidden">
+        <h1 class="section-title">A Love Letter For You</h1>
+        <h1>Your Special Day</h1>
+        <div class="letter-box">
+            <h3>Happy Birthday Sayangkuuu 🤍</h3>
+            <p id="typing-text"></p> 
+        </div>
+        <button id="btn-to-gallery" class="next-btn hidden" data-next="section-gallery">Our Memories ➔</button>
+    </section>
+
+    <section id="section-gallery" class="content-section hidden">
+        <h1 class="section-title">Our Memories</h1>
+        <p class="desc">Every moment captured in love</p>
+        <div class="polaroid-gallery">
+            <div class="polaroid"><img src="foto/4.jpg"></div>
+            <div class="polaroid"><img src="foto/6.jpg"></div>
+            <div class="polaroid"><img src="foto/19.jpg"></div>
+            <div class="polaroid"><img src="foto/10.jpg"></div>
+            <div class="polaroid"><img src="foto/13.jpg"></div>
+            <div class="polaroid"><img src="foto/16.jpg"></div>
+            <div class="polaroid"><img src="foto/17.jpg"></div>
+            <div class="polaroid"><img src="foto/18.jpg"></div>
+        </div>
+        <button class="next-btn" data-next="section-video">Watch Video ➔</button>
+    </section>
+
+    <section id="section-video" class="content-section hidden">
+        <h1 class="section-title">A MOMENT FOR YOU</h1>
+        <p class="desc">A special video message</p>
+        <div class="video-container">
+            <video id="my-video" controls>
+                <source src="foto/VIDEO.MOV" type="video/mp4">
+            </video>
+        </div>
+        <button class="next-btn" data-next="section-wishes">Birthday Wishes ➔</button>
+    </section>
+
+    <section id="section-wishes" class="content-section hidden">
+        <h1 class="section-title">Birthday Wishes</h1>
+        <h1 id="phrase-typing" class="typing-header"></h1>
+        <div class="letter-box text-center">
+            <p>I wish you happiness, good health, success, and endless blessings in this new chapter of your life. May all your dreams come true.</p>
+        </div>
+        <button class="next-btn" id="btn-replay">Replay From Start ↺</button>
+    </section>
+
+    <audio id="bg-music" src="music/RAIM LAODE.mp3" loop></audio>
+    <script src="script.js"></script>
+</body>
+</html>
